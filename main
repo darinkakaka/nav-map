@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Moodboard Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="moodboard">
+
+    <div class="item large center">
+      <img src="img/hero.jpg" alt="Figura central">
+    </div>
+
+    <div class="item portrait left-top">
+      <img src="img/face1.jpg" alt="Retrato 1">
+    </div>
+
+    <div class="item portrait right-top">
+      <img src="img/face2.jpg" alt="Retrato 2">
+    </div>
+
+    <div class="item square left-bottom">
+      <img src="img/selfie.jpg" alt="Selfie">
+    </div>
+
+    <div class="item square right-bottom">
+      <img src="img/face3.jpg" alt="Retrato 3">
+    </div>
+
+    <div class="item poster">
+      <img src="img/poster.jpg" alt="Poster">
+    </div>
+
+    <div class="logo">
+      <h1>GLOSTIVA</h1>
+      <span>wister</span>
+    </div>
+
+  </main>
+
+</body>
+</html>
